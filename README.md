@@ -19,8 +19,8 @@
 > **Note:** The backend is hosted on a free Render tier, so it may take ~30 seconds to wake up from inactivity on your first visit!
 
 ### Docker Hub Repositories
-- **Backend Image:** [`nipunjainn/inventory-backend`](https://hub.docker.com/r/nipunjainn/inventory-backend)
-- **Frontend Image:** [`nipunjainn/inventory-frontend`](https://hub.docker.com/r/nipunjainn/inventory-frontend)
+- **Backend Image:** [`manaswigaur/inventory-backend`](https://hub.docker.com/r/manaswigaur/inventory-backend)
+- **Frontend Image:** [`manaswigaur/inventory-frontend`](https://hub.docker.com/r/manaswigaur/inventory-frontend)
 
 ---
 

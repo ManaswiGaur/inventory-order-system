@@ -13,8 +13,8 @@
 ## 🚀 Live Demo & Docker Images
 
 ### Live Application
-- **Frontend (Web App):** [https://inventory-order-system-one.vercel.app](https://inventory-order-system-one.vercel.app)
-- **Backend (API Docs):** [https://inventory-order-system-iudo.onrender.com/docs](https://inventory-order-system-iudo.onrender.com/docs)
+- **Frontend (Web App):** [https://inventory-order-system-seven.vercel.app](https://inventory-order-system-seven.vercel.app)
+- **Backend (API Docs):** [https://inventory-order-systems.onrender.com/docs](https://inventory-order-systems.onrender.com/docs)
 
 > **Note:** The backend is hosted on a free Render tier, so it may take ~30 seconds to wake up from inactivity on your first visit!
 

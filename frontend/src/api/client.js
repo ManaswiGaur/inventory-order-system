@@ -1,9 +1,9 @@
 import axios from 'axios'
 
 // For production, set VITE_API_BASE_URL in environment variables
-// Local development defaults to http://localhost:8000/api/v1
-// Production should use your Render backend: https://inventory-order-systems.onrender.com/api/v1
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000/api/v1'
+// Local development should set this to http://localhost:8000/api/v1
+// Production defaults to Render backend when the env var is not present:
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://inventory-order-systems.onrender.com/api/v1'
 
 const apiClient = axios.create({
   baseURL: API_BASE_URL,

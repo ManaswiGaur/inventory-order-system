@@ -7,7 +7,8 @@ class Settings(BaseSettings):
     SECRET_KEY: str = "changeme-to-a-long-random-secret"
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440
-    ALLOWED_ORIGINS: str = "http://localhost:3000,http://localhost:5173"
+    # Local development origins + production Vercel frontend
+    ALLOWED_ORIGINS: str = "http://localhost:3000,http://localhost:5173,https://inventory-order-system-seven.vercel.app"
 
     @property
     def allowed_origins_list(self) -> List[str]:
